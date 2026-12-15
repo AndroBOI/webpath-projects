@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andrew Jovellanos | Personal Profile</title>
+  </head>
+  <body>
+    <header>
+      <h1>Andrew Jovellanos</h1>
+      <p>Computer Science Student and Web Developer</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <figure>
+          <img
+            src="https://picsum.photos/300/200"
+            alt="A placeholder photo standing in for a portrait of Andrew"
+          />
+          <figcaption>Replace this with a photo of yourself.</figcaption>
+        </figure>
+        <p>
+          I'm a <strong>computer science student</strong> who enjoys building
+          web apps. I'm currently learning <em>HTML, CSS and JavaScript</em>.
+        </p>
+      </section>
+
+      <section id="schedule">
+        <h2>My Class Schedule</h2>
+        <table>
+          <caption>
+            Class Schedule
+          </caption>
+          <thead>
+            <tr>
+              <th>Subject</th>
+              <th>Day</th>
+              <th>Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Web Programming</td>
+              <td>Monday</td>
+              <td>9:00 AM</td>
+            </tr>
+            <tr>
+              <td>Data Structures</td>
+              <td>Wednesday</td>
+              <td>1:00 PM</td>
+            </tr>
+            <tr>
+              <td>Databases</td>
+              <td>Friday</td>
+              <td>10:30 AM</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="/contact" method="post">
+          <p>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required minlength="2" />
+          </p>
+
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+
+          <p>
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic" required>
+              <option value="">Choose one</option>
+              <option value="project">Project idea</option>
+              <option value="question">Question</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              cols="40"
+              required
+              minlength="10"
+            ></textarea>
+          </p>
+
+          <p>
+            <label for="date">Preferred reply date</label>
+            <input type="date" id="date" name="date" />
+          </p>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Andrew Jovellanos</p>
+    </footer>
+  </body>
+</html>
